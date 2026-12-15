@@ -1,11 +1,11 @@
 {
-    "version":  "0.9.70-beta",
+    "version":  "0.9.71-beta",
     "minimum_supported_version":  "0.9.5-beta",
     "channel":  "beta",
-    "url":  "https://github.com/andresonanjorei-dotcom/trecho-releases/releases/download/v0.9.70-beta/Trecho-Beta-0.9.70-beta.zip",
-    "sha256":  "3b6b786540ffb4100849354a0282e8a5e7128f504fd00cc6c0850d56ad70ee4f",
-    "installer_url":  "https://github.com/andresonanjorei-dotcom/trecho-releases/releases/download/v0.9.70-beta/Trecho-0.9.70-beta.zip",
-    "installer_sha256":  "b12ed8528583f3a416ece131d9334229f749469c5907f1d4fd9cbdbfbe7ba4c2",
-    "notes":  "Contatos do celular separados por jogo (despachante do ETS2) e teclas escolhidas pelo motorista.",
+    "url":  "https://github.com/andresonanjorei-dotcom/trecho-releases/releases/download/v0.9.71-beta/Trecho-Beta-0.9.71-beta.zip",
+    "sha256":  "c086925adc06f723467f2971cbb53f7ce056316d26ac8b307b7cff5d8b8e923b",
+    "installer_url":  "https://github.com/andresonanjorei-dotcom/trecho-releases/releases/download/v0.9.71-beta/Trecho-0.9.71-beta.zip",
+    "installer_sha256":  "c46cbbf92ca1ebd9a1307268563f4c29c8e4eada2d23cfd2012c146bc977ffbd",
+    "notes":  "Evento de Natal no ATS e no ETS2: a persona entra no espirito natalino na Vila do Papai Noel.",
     "message":  ""
 }
