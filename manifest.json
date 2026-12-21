@@ -1,11 +1,11 @@
 {
-    "version":  "0.9.71-beta",
+    "version":  "0.9.72-beta",
     "minimum_supported_version":  "0.9.5-beta",
     "channel":  "beta",
-    "url":  "https://github.com/andresonanjorei-dotcom/trecho-releases/releases/download/v0.9.71-beta/Trecho-Beta-0.9.71-beta.zip",
-    "sha256":  "c086925adc06f723467f2971cbb53f7ce056316d26ac8b307b7cff5d8b8e923b",
-    "installer_url":  "https://github.com/andresonanjorei-dotcom/trecho-releases/releases/download/v0.9.71-beta/Trecho-0.9.71-beta.zip",
-    "installer_sha256":  "c46cbbf92ca1ebd9a1307268563f4c29c8e4eada2d23cfd2012c146bc977ffbd",
-    "notes":  "Evento de Natal no ATS e no ETS2: a persona entra no espirito natalino na Vila do Papai Noel.",
+    "url":  "https://github.com/andresonanjorei-dotcom/trecho-releases/releases/download/v0.9.72-beta/Trecho-Beta-0.9.72-beta.zip",
+    "sha256":  "25fa2cf09314e1bffdbe9d54fe1ddf32b037ffba8eeb68bbb390e6d82f2dd94f",
+    "installer_url":  "https://github.com/andresonanjorei-dotcom/trecho-releases/releases/download/v0.9.72-beta/Trecho-0.9.72-beta.zip",
+    "installer_sha256":  "fffc627b346729d368858a2f4470cb3c7253f4ef597173bbe121c2192daefb63",
+    "notes":  "Portarias pausam (aviso amarelo) quando o jogo atualiza; patio do ATS 1.62.3.2; Winterland e contratos do World of Trucks; coleta pela posicao do caminhao; Multidrop.",
     "message":  ""
 }
