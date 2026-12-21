@@ -1,11 +1,11 @@
 {
-    "version":  "0.9.74-beta",
+    "version":  "0.9.75-beta",
     "minimum_supported_version":  "0.9.5-beta",
     "channel":  "beta",
-    "url":  "https://github.com/andresonanjorei-dotcom/trecho-releases/releases/download/v0.9.74-beta/Trecho-Beta-0.9.74-beta.zip",
-    "sha256":  "6f43eeb96bc6719e1705b79107d45fc4440dfc0fe03a3ced7e7796e96a9d371c",
-    "installer_url":  "https://github.com/andresonanjorei-dotcom/trecho-releases/releases/download/v0.9.74-beta/Trecho-0.9.74-beta.zip",
-    "installer_sha256":  "a61e555949cf100a9e02210264efc55ac17b47cef52d7f2efad5f3ee1bcda2b4",
-    "notes":  "Cadastro/CDL: data de nascimento dd/mm/aaaa que nao se apaga, foto do motorista, F5 e virgula no PC novo, instalador instala o Python sozinho.",
+    "url":  "https://github.com/andresonanjorei-dotcom/trecho-releases/releases/download/v0.9.75-beta/Trecho-Beta-0.9.75-beta.zip",
+    "sha256":  "940286be0b973d7373f48ea97f55f9898948c4f2b7431de39df07ea45a671d5b",
+    "installer_url":  "https://github.com/andresonanjorei-dotcom/trecho-releases/releases/download/v0.9.75-beta/Trecho-0.9.75-beta.zip",
+    "installer_sha256":  "0bdd22eb4ff4e7affa970c4bdb501876070d48f9d5180202e2eddd3a55b5c3c7",
+    "notes":  "Portarias voltam sozinhas depois da atualizacao do ATS (1.62.3.2), validador das Portarias corrigido, troca de persona nunca no meio da rua.",
     "message":  ""
 }
