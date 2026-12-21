@@ -1,11 +1,11 @@
 {
-    "version":  "0.9.73-beta",
+    "version":  "0.9.74-beta",
     "minimum_supported_version":  "0.9.5-beta",
     "channel":  "beta",
-    "url":  "https://github.com/andresonanjorei-dotcom/trecho-releases/releases/download/v0.9.73-beta/Trecho-Beta-0.9.73-beta.zip",
-    "sha256":  "e28e270b46e3155e57ee452b2307e7bab3253e5048f7e4a45d3a8f8c2e47ceb9",
-    "installer_url":  "https://github.com/andresonanjorei-dotcom/trecho-releases/releases/download/v0.9.73-beta/Trecho-0.9.73-beta.zip",
-    "installer_sha256":  "116b50f07f6dc5388b9064f5df446cbc52000c64b410e651360b742031968fae",
-    "notes":  "Seguranca: a persona so aciona comando no caminhao quando o motorista pede falando; Winterland sem aviso de expedicao na coleta.",
+    "url":  "https://github.com/andresonanjorei-dotcom/trecho-releases/releases/download/v0.9.74-beta/Trecho-Beta-0.9.74-beta.zip",
+    "sha256":  "6f43eeb96bc6719e1705b79107d45fc4440dfc0fe03a3ced7e7796e96a9d371c",
+    "installer_url":  "https://github.com/andresonanjorei-dotcom/trecho-releases/releases/download/v0.9.74-beta/Trecho-0.9.74-beta.zip",
+    "installer_sha256":  "a61e555949cf100a9e02210264efc55ac17b47cef52d7f2efad5f3ee1bcda2b4",
+    "notes":  "Cadastro/CDL: data de nascimento dd/mm/aaaa que nao se apaga, foto do motorista, F5 e virgula no PC novo, instalador instala o Python sozinho.",
     "message":  ""
 }
