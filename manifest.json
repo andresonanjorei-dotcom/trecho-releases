@@ -1,11 +1,11 @@
 {
-    "version":  "0.9.72-beta",
+    "version":  "0.9.73-beta",
     "minimum_supported_version":  "0.9.5-beta",
     "channel":  "beta",
-    "url":  "https://github.com/andresonanjorei-dotcom/trecho-releases/releases/download/v0.9.72-beta/Trecho-Beta-0.9.72-beta.zip",
-    "sha256":  "25fa2cf09314e1bffdbe9d54fe1ddf32b037ffba8eeb68bbb390e6d82f2dd94f",
-    "installer_url":  "https://github.com/andresonanjorei-dotcom/trecho-releases/releases/download/v0.9.72-beta/Trecho-0.9.72-beta.zip",
-    "installer_sha256":  "fffc627b346729d368858a2f4470cb3c7253f4ef597173bbe121c2192daefb63",
-    "notes":  "Portarias pausam (aviso amarelo) quando o jogo atualiza; patio do ATS 1.62.3.2; Winterland e contratos do World of Trucks; coleta pela posicao do caminhao; Multidrop.",
+    "url":  "https://github.com/andresonanjorei-dotcom/trecho-releases/releases/download/v0.9.73-beta/Trecho-Beta-0.9.73-beta.zip",
+    "sha256":  "e28e270b46e3155e57ee452b2307e7bab3253e5048f7e4a45d3a8f8c2e47ceb9",
+    "installer_url":  "https://github.com/andresonanjorei-dotcom/trecho-releases/releases/download/v0.9.73-beta/Trecho-0.9.73-beta.zip",
+    "installer_sha256":  "116b50f07f6dc5388b9064f5df446cbc52000c64b410e651360b742031968fae",
+    "notes":  "Seguranca: a persona so aciona comando no caminhao quando o motorista pede falando; Winterland sem aviso de expedicao na coleta.",
     "message":  ""
 }
